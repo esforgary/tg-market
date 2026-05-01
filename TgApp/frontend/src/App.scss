@@ -1,0 +1,49 @@
+html, body {
+  height: 100%;
+  background-color: #252525;
+  color: white;
+  margin: 0;      
+  padding: 0; 
+}
+
+.wrapper {
+  display: grid;
+  gap: 40px;
+  padding: 40px;          // одинаковые отступы по краям
+  background-color: #252525;
+  min-height: 100vh;
+  justify-content: center;  // центр по горизонтали
+  align-content: center;     // строки НЕ растягиваются
+}
+
+.wrapper > * {
+  margin: 0;               // если Bootstrap что-то добавляет
+}
+
+
+@media (min-width: 1200px) {
+  .wrapper {
+    grid-template-columns: repeat(4, 220px);
+  }
+}
+
+@media (max-width: 1199px) {
+  .wrapper {
+    grid-template-columns: repeat(3, 220px);
+  }
+}
+
+@media (max-width: 900px) {
+  .wrapper {
+    grid-template-columns: repeat(2, 220px);
+  }
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    grid-template-columns: repeat(1, 220px);
+  }
+}
+
+
+

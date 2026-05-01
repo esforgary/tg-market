@@ -1,0 +1,47 @@
+.product-card {
+  width: 220px;
+  height: 220px;
+  border: 0.5px solid #494949;
+  border-radius: 15px;
+  padding: 15px;
+  background-color: transparent;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card__image {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.product-card__title {
+  margin: 10px 0 4px 0;
+  align-self: flex-end;
+}
+
+.product-card__description {
+  margin: 0;
+  align-self: flex-end;
+  font-size: 14px;
+  color: #6c6c6c;
+  opacity: 0.8;
+}
+
+.product-card__button {
+  margin-top: auto;              // толкает кнопку вниз
+  align-self: flex-end;          // прижимает вправо
+  border: none;
+  background: linear-gradient(135deg, #e54646, #ff1c77);
+  font-weight: bold;
+  min-width: 100px;
+  border-radius: 10px;
+  transition: background 0.5s ease;
+}
+
+.product-card__button:hover {
+  transition: background 0.5s ease;
+  background: #38b034;
+}
